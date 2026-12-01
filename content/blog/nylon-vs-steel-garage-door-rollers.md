@@ -45,6 +45,6 @@ Left alone, badly worn rollers can cause the door to jump its track. See [garage
 
 The bottom roller brackets are connected to the lift cables, which are under high tension from the springs. Removing them without the right training can cause serious injury. Leave roller replacement, especially on the bottom section, to a trained technician.
 
-## Roller repair in Chicago and Indianapolis
+## Roller repair in Cincinnati and across Ohio
 
-Premium Garage Door Services replaces worn rollers, lubricates the tracks and tunes your door for smooth, quiet running in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Roller repair](/services/roller-repair/) · [Request a free estimate](/contact/)
+Premium Garage Door Services replaces worn rollers, lubricates the tracks and tunes your door for smooth, quiet running in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Roller repair](/services/roller-repair/) · [Request a free estimate](/contact/)

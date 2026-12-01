@@ -6,11 +6,11 @@ import { locationList, type LocationId } from '../../config/locations';
 import { cn } from '../../lib/cn';
 
 /**
- * Tabbed Chicago / Indianapolis selector for general pages. Each tab shows only
+ * Tabbed Cincinnati / Ohio selector for general pages. Each tab shows only
  * that city's phone number and links to its location-specific pages.
  */
 export default function LocationSwitcher({ segment, dark = true }: { segment?: 'residential'; dark?: boolean }) {
-  const [active, setActive] = useState<LocationId>('chicago');
+  const [active, setActive] = useState<LocationId>('cincinnati');
   const loc = locationList.find(l => l.id === active)!;
   const uid = useId();
   const pagePath = `/locations/${loc.id}${segment ? `/${segment}` : ''}`;
@@ -18,7 +18,7 @@ export default function LocationSwitcher({ segment, dark = true }: { segment?: '
   return (
     <div className={cn('rounded-lg border p-2', dark ? 'on-dark border-white/10 bg-ink-800/80 backdrop-blur-xl' : 'border-stone-200 bg-white shadow-card')}>
       <div role="tablist" aria-label="Choose your location" className={cn('relative grid grid-cols-2 rounded-md p-1', dark ? 'bg-ink-900/60' : 'bg-stone-100')}>
-        <span aria-hidden="true" className={cn('absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded bg-gold-400 transition-transform duration-500 ease-[cubic-bezier(.22,1,.36,1)]', active === 'indianapolis' && 'translate-x-full')} />
+        <span aria-hidden="true" className={cn('absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded bg-gold-400 transition-transform duration-500 ease-[cubic-bezier(.22,1,.36,1)]', active === 'ohio' && 'translate-x-full')} />
         {locationList.map(l => {
           const selected = l.id === active;
           return (

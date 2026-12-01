@@ -1,6 +1,6 @@
 ---
 title: Broken Garage Door Spring? Signs, Risks and What to Do Next
-description: How to tell if your garage door spring is broken, why you should not open the door, and what a technician does to repair it in Chicago or Indianapolis.
+description: How to tell if your garage door spring is broken, why you should not open the door, and what a technician does to repair it in Cincinnati and across Ohio.
 date: 2026-10-22
 image: detail-tools
 imageAlt: Garage door technician tools laid out for a spring repair
@@ -33,7 +33,7 @@ If your car is stuck inside, call for emergency service rather than lifting the 
 
 ## Torsion vs. extension springs
 
-Most garages in Chicago and Indianapolis use one of two systems:
+Most garages in Cincinnati and across Ohio use one of two systems:
 
 | Type | Where it is | What it looks like |
 |---|---|---|
@@ -64,4 +64,4 @@ Wondering how long new springs will last? See [how long do garage door springs l
 
 ## Need help with a broken spring?
 
-Premium Garage Door Services offers same-day spring repair whenever possible and 24/7 emergency help in both cities. Call [our Chicago team](/locations/chicago/) or [our Indianapolis team](/locations/indianapolis/), or [request a free onsite estimate](/contact/).
+Premium Garage Door Services offers same-day spring repair whenever possible and 24/7 emergency help in Cincinnati and across Ohio. Call [our Cincinnati team](/locations/cincinnati/) or [our Ohio team](/locations/ohio/), or [request a free onsite estimate](/contact/).

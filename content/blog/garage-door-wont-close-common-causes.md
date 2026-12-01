@@ -55,4 +55,4 @@ Call a technician if:
 - The sensors are aligned and clean but the door still reverses
 - You need the door secured tonight
 
-Premium Garage Door Services provides 24/7 emergency service in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Request a free estimate](/contact/) or call your local line.
+Premium Garage Door Services provides 24/7 emergency service in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Request a free estimate](/contact/) or call your local line.

@@ -18,6 +18,7 @@ const pages = [];
 
 const routes = new Set(pages.map(p => '/' + path.relative(DIST, path.dirname(p)).replace(/\\/g, '/')).map(r => (r === '/' ? '/' : r + '/')));
 const titles = new Map();
+const moved = new Set();
 let errors = 0;
 let warnings = 0;
 const err = (r, m) => { errors++; console.log(`ERROR  ${r}  ${m}`); };
@@ -25,7 +26,11 @@ const warn = (r, m) => { warnings++; console.log(`warn   ${r}  ${m}`); };
 
 for (const file of pages) {
   const html = fs.readFileSync(file, 'utf8');
-  const rel = path.relative(DIST, path.dirname(file)).replace(/\\/g, '/');
+  if (html.includes('http-equiv="refresh"')) { // redirect page for a moved URL (see prerender.mjs)
+    moved.add(`/${path.relative(DIST, path.dirname(file)).replace(/\\/g, '/')}/`);
+    continue;
+  }
+  const rel =path.relative(DIST, path.dirname(file)).replace(/\\/g, '/');
   const route = rel ? `/${rel}/` : '/';
   const title = decode((html.match(/<title[^>]*>([^<]*)<\/title>/) || [])[1] || '');
   const desc = decode((html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/) || [])[1] || '');
@@ -60,7 +65,7 @@ for (const file of pages) {
 }
 
 const sitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
-for (const r of routes) if (!sitemap.includes(`premiumdoorservices.com${r}<`) && !sitemap.includes(`${r}</loc>`)) warn(r, 'not in sitemap.xml');
+for (const r of routes) if (!moved.has(r) && !sitemap.includes(`premiumdoorservices.com${r}<`) && !sitemap.includes(`${r}</loc>`)) warn(r, 'not in sitemap.xml');
 
 console.log(`\n${pages.length} pages checked: ${errors} errors, ${warnings} warnings`);
 process.exit(errors ? 1 : 0);

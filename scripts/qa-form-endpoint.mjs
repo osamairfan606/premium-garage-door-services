@@ -38,15 +38,15 @@ async function fillAndSubmit(page) {
 
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
 page.setDefaultTimeout(90000);
-await page.goto('http://localhost:4186/locations/chicago', { waitUntil: 'networkidle' });
+await page.goto('http://localhost:4186/locations/cincinnati', { waitUntil: 'networkidle' });
 await page.locator('#quote').scrollIntoViewIfNeeded();
 await fillAndSubmit(page);
 check('Success state shown after 2xx response', await page.getByText('Request received').isVisible());
-check('Payload sent with locked Chicago location', received[0]?.location === 'chicago' && received[0]?.locationPhone === '(312) 626-5158', JSON.stringify(received[0] ?? {}).slice(0, 160));
-check('Success state offers Chicago number', (await page.locator('[role="status"] a[href^="tel:"]').getAttribute('href')) === 'tel:+13126265158');
+check('Payload sent with locked Cincinnati location', received[0]?.location === 'cincinnati' && received[0]?.locationPhone === '(283) 210-7627', JSON.stringify(received[0] ?? {}).slice(0, 160));
+check('Success state offers Cincinnati number', (await page.locator('[role="status"] a[href^="tel:"]').getAttribute('href')) === 'tel:+12832107627');
 
 mode = 'fail';
-await page.goto('http://localhost:4186/locations/chicago', { waitUntil: 'networkidle' });
+await page.goto('http://localhost:4186/locations/cincinnati', { waitUntil: 'networkidle' });
 await fillAndSubmit(page);
 check('Error state shown after 5xx response', await page.getByText('couldn’t send your request').isVisible());
 

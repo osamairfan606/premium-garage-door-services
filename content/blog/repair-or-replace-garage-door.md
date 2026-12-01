@@ -59,4 +59,4 @@ Planning a new door? See [how long garage door installation takes](/blog/how-lon
 
 See [what to expect from a free garage door estimate](/blog/free-garage-door-estimate-what-to-expect/).
 
-Not sure whether to repair or replace? Premium Garage Door Services offers free onsite estimates in Chicago and Indianapolis. [Request yours](/contact/) or call [Chicago](/locations/chicago/) or [Indianapolis](/locations/indianapolis/).
+Not sure whether to repair or replace? Premium Garage Door Services offers free onsite estimates in Cincinnati and across Ohio. [Request yours](/contact/) or call [Cincinnati](/locations/cincinnati/) or [Ohio](/locations/ohio/).

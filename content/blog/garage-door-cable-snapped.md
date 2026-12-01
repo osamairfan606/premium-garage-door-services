@@ -62,4 +62,4 @@ During a [garage door cable repair](/services/cable-repair/), a technician will 
 
 ## Get your cable repaired safely
 
-Premium Garage Door Services repairs garage door cables in Chicago and Indianapolis, with same-day service whenever possible. [Request a free estimate](/contact/) or call your local team any time.
+Premium Garage Door Services repairs garage door cables in Cincinnati and across Ohio, with same-day service whenever possible. [Request a free estimate](/contact/) or call your local team any time.

@@ -1,14 +1,14 @@
 ---
-title: Winter Garage Door Maintenance Checklist (Chicago & Indy)
+title: Winter Garage Door Maintenance Checklist (Cincinnati & Ohio)
 description: Get your garage door ready for a Midwest winter. A 10-step maintenance checklist covering springs, weatherstripping, sensors, lubrication and the opener.
 date: 2026-10-22
 image: res-house-dusk
 imageAlt: Two-car garage on a craftsman-style home at dusk
-tags: Maintenance, Winter, Chicago, Indianapolis
+tags: Maintenance, Winter, Cincinnati, Ohio
 services: maintenance-tune-up, roller-repair
 ---
 
-Cold weather is hard on garage doors. Metal contracts, lubricants thicken, and springs that were already worn are more likely to break on a freezing morning. A little maintenance in the fall helps your door keep working through a Chicago or Indianapolis winter.
+Cold weather is hard on garage doors. Metal contracts, lubricants thicken, and springs that were already worn are more likely to break on a freezing morning. A little maintenance in the fall helps your door keep working through a Cincinnati or Ohio winter.
 
 ## Your 10-step winter checklist
 
@@ -60,4 +60,4 @@ A yearly [garage door maintenance and tune-up](/services/maintenance-tune-up/) c
 
 ## Get your door winter-ready
 
-Premium Garage Door Services offers tune-ups and same-day repairs in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Request a free estimate](/contact/) or call your local line for 24/7 help.
+Premium Garage Door Services offers tune-ups and same-day repairs in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Request a free estimate](/contact/) or call your local line for 24/7 help.

@@ -14,8 +14,8 @@ const EDGE = process.env.BROWSER_PATH || 'C:/Program Files (x86)/Microsoft/Edge/
 const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8');
 const routes = [...sitemap.matchAll(/<loc>https?:\/\/[^/]+(\/[^<]*)<\/loc>/g)].map(m => m[1]);
 
-const CHI = { tel: 'tel:+13126265158', text: '(312) 626-5158' };
-const IND = { tel: 'tel:+14632622862', text: '(463) 262-2862' };
+// One phone line for the whole business.
+const TEL = { tel: 'tel:+12832107627', text: '(283) 210-7627' };
 const FORBIDDEN = [/columbus/i, /380\)?\s*270-1545/, /513\)?\s*586-6166/, /\bOhio\b/, /Florida/i];
 
 const server = spawn(process.execPath, ['scripts/serve.mjs', String(PORT)], { stdio: 'pipe' });
@@ -74,17 +74,8 @@ for (const vp of [{ name: 'desktop', width: 1440, height: 900 }, { name: 'mobile
       if (data.imgsNoAlt) report(route, `${data.imgsNoAlt} images without alt`);
       data.brokenImgs.forEach(s => report(route, `broken image ${s}`));
       for (const re of FORBIDDEN) if (re.test(data.html)) report(route, `forbidden content ${re}`);
-      const isChi = route.startsWith('/locations/chicago');
-      const isInd = route.startsWith('/locations/indianapolis');
-      if (isChi) {
-        if (!data.tels.includes(CHI.tel)) report(route, 'missing Chicago tel link');
-        if (data.tels.includes(IND.tel) || data.text.includes(IND.text)) report(route, 'Indianapolis number on Chicago page');
-      }
-      if (isInd) {
-        if (!data.tels.includes(IND.tel)) report(route, 'missing Indianapolis tel link');
-        if (data.tels.includes(CHI.tel) || data.text.includes(CHI.text)) report(route, 'Chicago number on Indianapolis page');
-      }
-      const badTel = data.tels.filter(t => t !== CHI.tel && t !== IND.tel);
+      if (route.startsWith('/locations/') && !data.tels.includes(TEL.tel)) report(route, 'missing tel link');
+      const badTel = data.tels.filter(t => t !== TEL.tel);
       if (badTel.length) report(route, `unexpected tel links ${badTel}`);
       console.log(`✓ ${route}  "${data.title}"  tel:${[...new Set(data.tels)].join(',')}`);
     } else {

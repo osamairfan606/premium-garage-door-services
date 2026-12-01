@@ -2,8 +2,8 @@
 title: Why Garage Door Springs Break in Cold Weather
 description: Garage door springs often break on the coldest mornings. Learn why cold weather stresses springs, the warning signs, and how to lower the risk this winter.
 date: 2026-10-28
-image: chicago-night
-imageAlt: Chicago skyline at night
+image: res-house-dusk
+imageAlt: Home with lit garage doors at night
 tags: Springs, Winter, Garage Door Repair
 services: broken-spring-repair, maintenance-tune-up
 ---
@@ -51,6 +51,6 @@ Our [winter garage door maintenance checklist](/blog/winter-garage-door-maintena
 
 Springs hold enormous tension. Adjusting, unwinding or replacing them without the right tools and training can cause serious injury. If you think a spring is worn or broken, stop using the door and call a technician.
 
-## Broken spring help in Chicago and Indianapolis
+## Broken spring help in Cincinnati and across Ohio
 
-Premium Garage Door Services replaces broken springs in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/), with 24/7 emergency service and same-day appointments whenever possible. [Broken spring repair](/services/broken-spring-repair/) · [Request a free estimate](/contact/)
+Premium Garage Door Services replaces broken springs in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/), with 24/7 emergency service and same-day appointments whenever possible. [Broken spring repair](/services/broken-spring-repair/) · [Request a free estimate](/contact/)

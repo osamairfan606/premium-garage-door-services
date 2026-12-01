@@ -46,14 +46,14 @@ function HomeHero() {
               {firstTimeOffer.headline} <span className="font-normal text-white/60">· T&amp;C apply</span>
             </Link>
           </m.div>
-          <m.p variants={item} className="eyebrow eyebrow-light">Chicago, IL · Indianapolis, IN</m.p>
+          <m.p variants={item} className="eyebrow eyebrow-light">Cincinnati · Ohio</m.p>
           <h1 className="mt-6 text-[2.75rem] font-semibold leading-[0.98] sm:text-6xl lg:text-[5.25rem]">
             <m.span variants={item} className="block">Garage door repair</m.span>
             <m.span variants={item} className="block">& installation</m.span>
             <m.span variants={item} className="accent-serif block text-gold-200">you can trust.</m.span>
           </h1>
           <m.p variants={item} className="mt-7 max-w-xl text-lg leading-relaxed text-white/75 md:text-xl">
-            Broken spring, stuck door or faulty opener? Premium Garage Door Services provides same-day repair, experienced technicians, honest pricing and 24/7 emergency service in Chicago and Indianapolis.
+            Broken spring, stuck door or faulty opener? Premium Garage Door Services provides same-day repair, experienced technicians, honest pricing and 24/7 emergency service in Cincinnati and across Ohio.
           </m.p>
           <m.div variants={item} className="mt-10 flex flex-wrap items-center gap-3">
             <Button to="/contact" size="lg">
@@ -105,8 +105,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Premium Garage Door Services | Chicago & Indianapolis"
-        description="Premium Garage Door Services: 24/7 garage door repair, spring replacement, openers and new doors in Chicago, IL and Indianapolis, IN. Free onsite estimates."
+        title="Premium Garage Door Services | Cincinnati & Ohio"
+        description="Premium Garage Door Services: 24/7 garage door repair, spring replacement, openers and new doors in Cincinnati and across Ohio. Free onsite estimates."
         path="/"
         jsonLd={[websiteSchema(), faqSchema(generalFaqs.slice(0, 6))]}
       />

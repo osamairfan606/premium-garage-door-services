@@ -29,7 +29,7 @@ export interface Service {
 export const services: Service[] = [
   {
     slug: 'garage-door-repair',
-    seoTitle: 'Garage Door Repair Chicago & Indianapolis | 24/7',
+    seoTitle: 'Garage Door Repair Cincinnati & Ohio | 24/7',
     name: 'Garage Door Repair',
     short: 'Door Repair',
     icon: 'wrench',
@@ -52,7 +52,7 @@ export const services: Service[] = [
   },
   {
     slug: 'broken-spring-repair',
-    seoTitle: 'Garage Door Spring Repair | Chicago & Indianapolis',
+    seoTitle: 'Garage Door Spring Repair | Cincinnati & Ohio',
     name: 'Broken Spring Repair',
     short: 'Spring Repair',
     icon: 'spring',
@@ -75,7 +75,7 @@ export const services: Service[] = [
   },
   {
     slug: 'garage-door-opener-repair-installation',
-    seoTitle: 'Garage Door Opener Repair & Installation | Chicago & Indy',
+    seoTitle: 'Garage Door Opener Repair & Installation | Cincinnati & Ohio',
     name: 'Opener Installation & Repair',
     short: 'Openers',
     icon: 'opener',
@@ -98,7 +98,7 @@ export const services: Service[] = [
   },
   {
     slug: 'garage-door-installation',
-    seoTitle: 'New Garage Door Installation | Chicago & Indianapolis',
+    seoTitle: 'New Garage Door Installation | Cincinnati & Ohio',
     name: 'Garage Door Installation & Replacement',
     short: 'Installation',
     icon: 'door',
@@ -121,7 +121,7 @@ export const services: Service[] = [
   },
   {
     slug: 'off-track-repair',
-    seoTitle: 'Garage Door Off Track Repair | Chicago & Indianapolis',
+    seoTitle: 'Garage Door Off Track Repair | Cincinnati & Ohio',
     name: 'Door Off Track Repair',
     short: 'Off Track',
     icon: 'track',
@@ -143,7 +143,7 @@ export const services: Service[] = [
   },
   {
     slug: 'cable-repair',
-    seoTitle: 'Garage Door Cable Repair | Chicago & Indianapolis',
+    seoTitle: 'Garage Door Cable Repair | Cincinnati & Ohio',
     name: 'Cable Repair',
     short: 'Cables',
     icon: 'cable',
@@ -165,7 +165,7 @@ export const services: Service[] = [
   },
   {
     slug: 'roller-repair',
-    seoTitle: 'Garage Door Roller Repair | Chicago & Indianapolis',
+    seoTitle: 'Garage Door Roller Repair | Cincinnati & Ohio',
     name: 'Roller Repair',
     short: 'Rollers',
     icon: 'roller',
@@ -187,7 +187,7 @@ export const services: Service[] = [
   },
   {
     slug: 'panel-repair',
-    seoTitle: 'Garage Door Panel Repair | Chicago & Indianapolis',
+    seoTitle: 'Garage Door Panel Repair | Cincinnati & Ohio',
     name: 'Panel Repair',
     short: 'Panels',
     icon: 'panel',
@@ -209,7 +209,7 @@ export const services: Service[] = [
   },
   {
     slug: 'maintenance-tune-up',
-    seoTitle: 'Garage Door Maintenance & Tune-Up | Chicago & Indy',
+    seoTitle: 'Garage Door Maintenance & Tune-Up | Cincinnati & Ohio',
     name: 'Maintenance & Tune-Up',
     short: 'Tune-Ups',
     icon: 'tune',

@@ -56,4 +56,4 @@ See [when to replace your garage door opener: 7 signs](/blog/when-to-replace-gar
 
 ## Get help with your opener
 
-Premium Garage Door Services repairs and installs garage door openers in Chicago and Indianapolis, with 24/7 emergency help. [Request a free estimate](/contact/) or call [Chicago](/locations/chicago/) or [Indianapolis](/locations/indianapolis/).
+Premium Garage Door Services repairs and installs garage door openers in Cincinnati and across Ohio, with 24/7 emergency help. [Request a free estimate](/contact/) or call [Cincinnati](/locations/cincinnati/) or [Ohio](/locations/ohio/).

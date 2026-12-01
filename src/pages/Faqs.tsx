@@ -15,8 +15,8 @@ import type { FaqItem } from '../config/locations';
 const groups: { id: string; label: string; faqs: FaqItem[]; link?: { to: string; label: string } }[] = [
   { id: 'general', label: 'General', faqs: generalFaqs },
   { id: 'residential', label: 'Residential', faqs: residentialCopy.faqs, link: { to: '/services/residential', label: 'Residential services' } },
-  { id: 'chicago', label: 'Chicago', faqs: locations.chicago.faqs, link: { to: '/locations/chicago', label: 'Chicago service area' } },
-  { id: 'indianapolis', label: 'Indianapolis', faqs: locations.indianapolis.faqs, link: { to: '/locations/indianapolis', label: 'Indianapolis service area' } },
+  { id: 'cincinnati', label: 'Cincinnati', faqs: locations.cincinnati.faqs, link: { to: '/locations/cincinnati', label: 'Cincinnati service area' } },
+  { id: 'ohio', label: 'Ohio', faqs: locations.ohio.faqs, link: { to: '/locations/ohio', label: 'Ohio service area' } },
 ];
 
 export default function Faqs() {
@@ -27,7 +27,7 @@ export default function Faqs() {
     <>
       <Seo
         title="Garage Door FAQs | Repairs, Springs & Openers"
-        description="Answers to common questions about garage door repair, spring replacement, openers, emergency service and free estimates in Chicago and Indianapolis."
+        description="Answers to common questions about garage door repair, spring replacement, openers, emergency service and free estimates in Cincinnati and across Ohio."
         path="/faqs"
         jsonLd={[breadcrumbSchema(crumbs), faqSchema(generalFaqs)]}
       />

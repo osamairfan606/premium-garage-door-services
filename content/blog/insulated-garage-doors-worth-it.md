@@ -1,6 +1,6 @@
 ---
 title: Insulated Garage Doors: Are They Worth It in the Midwest?
-description: Are insulated garage doors worth it in Chicago and Indianapolis? Learn how insulation and R-value work, who benefits most and what to compare before buying.
+description: Are insulated garage doors worth it in Cincinnati and across Ohio? Learn how insulation and R-value work, who benefits most and what to compare before buying.
 date: 2026-10-26
 image: res-house-suburban
 imageAlt: Suburban home with an insulated single garage door
@@ -56,4 +56,4 @@ Choosing a style? Compare [carriage-style vs. modern garage doors](/blog/carriag
 
 ## Talk to us about an insulated door
 
-Premium Garage Door Services installs new garage doors in Chicago and Indianapolis, with a free onsite estimate on new doors. We will help you compare insulation, style and price. [Garage door installation](/services/garage-door-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services installs new garage doors in Cincinnati and across Ohio, with a free onsite estimate on new doors. We will help you compare insulation, style and price. [Garage door installation](/services/garage-door-installation/) · [Request a free estimate](/contact/)

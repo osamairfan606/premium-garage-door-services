@@ -54,4 +54,4 @@ Keypad giving trouble? See [garage door keypad not working? 7 things to check](/
 
 ## Need help?
 
-Our technicians program remotes and keypads, fix range problems and install new openers in Chicago and Indianapolis. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)
+Our technicians program remotes and keypads, fix range problems and install new openers in Cincinnati and across Ohio. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)

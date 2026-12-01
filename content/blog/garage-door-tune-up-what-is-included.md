@@ -46,7 +46,7 @@ The bottom seal and side seals are checked for cracks and gaps that let in cold 
 
 ## How often should you book a tune-up?
 
-About once a year is right for most homes. A door used many times a day, or a commercial door, benefits from more frequent checks. Many homeowners in Chicago and Indianapolis book before winter, when cold weather puts the most stress on springs and openers.
+About once a year is right for most homes. A door used many times a day, or a commercial door, benefits from more frequent checks. Many homeowners in Cincinnati and across Ohio book before winter, when cold weather puts the most stress on springs and openers.
 
 ## Signs you need a tune-up now
 
@@ -66,4 +66,4 @@ Leave springs, cables and bottom brackets to a professional. They hold dangerous
 
 ## Book a garage door tune-up
 
-Premium Garage Door Services offers maintenance and tune-ups in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Maintenance and tune-up](/services/maintenance-tune-up/) · [Request a free estimate](/contact/)
+Premium Garage Door Services offers maintenance and tune-ups in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Maintenance and tune-up](/services/maintenance-tune-up/) · [Request a free estimate](/contact/)

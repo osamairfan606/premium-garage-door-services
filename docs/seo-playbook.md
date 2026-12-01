@@ -1,6 +1,6 @@
 # SEO playbook: premiumdoorservices.com
 
-Goal: rank first for the brand ("premium garage door services") and climb for garage door service keywords in Chicago and Indianapolis.
+Goal: rank first for the brand ("premium garage door services") and climb for garage door service keywords in Cincinnati and across Ohio.
 
 No one can guarantee a #1 position. Rankings depend on Google, competitors and time. Brand searches usually move first, within weeks of the work below. Competitive city keywords such as "garage door repair chicago" take months of steady reviews, links and content. Local "map pack" results are driven mostly by the Google Business Profile, not by the website.
 
@@ -13,7 +13,7 @@ No one can guarantee a #1 position. Rankings depend on Google, competitors and t
   - WebSite, with the brand name "Premium Garage Door Services";
   - BreadcrumbList, FAQPage, Service (per city and service), Blog and BlogPosting.
 - **Keyword-focused titles:**
-  - service pages: "Garage Door Spring Repair | Chicago & Indianapolis";
+  - service pages: "Garage Door Spring Repair | Cincinnati & Ohio";
   - city pages: "Garage Door Repair Chicago, IL | 24/7 · phone".
 - **Blog** at `/blog/` with three starter articles. See [blog-guide.md](blog-guide.md).
 - `sitemap.xml` includes every page and post with `lastmod`, and `robots.txt` points to it.
@@ -27,13 +27,13 @@ No one can guarantee a #1 position. Rankings depend on Google, competitors and t
    2. Verify it with the DNS TXT record (GoDaddy → Domain → DNS → Add TXT).
    3. Submit `https://premiumdoorservices.com/sitemap.xml`.
    4. Remove any old WordPress/Yoast sitemaps (such as `sitemap_index.xml`), because they now return 404.
-   5. Use **URL Inspection → Request indexing** for `/`, `/locations/chicago/`, `/locations/indianapolis/` and `/blog/`.
+   5. Use **URL Inspection → Request indexing** for `/`, `/locations/cincinnati/`, `/locations/ohio/` and `/blog/`.
 2. **Bing Webmaster Tools:** import the site from Search Console. Bing also feeds ChatGPT search and Copilot.
 3. **Analytics:** the old WordPress site used Site Kit and Google Tag Manager. The new site does not track visits yet. Send the GA4 Measurement ID (`G-…`) or GTM container ID so it can be added.
 4. **Google Business Profile.** This is the biggest factor for local rankings.
-   - Set up one profile per city (Chicago and Indianapolis), each with that city's phone number. If there is no public office, set it up as a service-area business and hide the address.
+   - Set up one profile per city (Cincinnati and Ohio), each with that city's phone number. If there is no public office, set it up as a service-area business and hide the address.
    - **Name:** exactly the real business name, for example "Premium Garage Door Services". Adding keywords to the name breaks Google's rules and gets profiles suspended.
-   - **Website:** the city page (`https://premiumdoorservices.com/locations/chicago/` or `/locations/indianapolis/`).
+   - **Website:** the city page (`https://premiumdoorservices.com/locations/cincinnati/` or `/locations/ohio/`).
    - **Category:** the closest garage door category. Add secondary categories for repair and installation where available.
    - Fill in services, service areas (city and nearby suburbs), hours (24/7), a description, and real photos of jobs, vans and the team.
 5. **Social profiles.** Create or claim Facebook, Instagram, YouTube and LinkedIn. Send the links so they can be added to `src/config/site.ts → social`, which adds them to the site footer and to schema `sameAs`.
@@ -43,8 +43,8 @@ No one can guarantee a #1 position. Rankings depend on Google, competitors and t
 | Group | Keywords | Page |
 |---|---|---|
 | Brand | premium garage door services, premium garage door service, premium door services, premium garage door chicago, premium garage door indianapolis | Home, About |
-| Chicago core | garage door repair chicago, emergency garage door repair chicago, garage door service chicago | /locations/chicago/ |
-| Indianapolis core | garage door repair indianapolis, emergency garage door repair indianapolis, garage door service indianapolis | /locations/indianapolis/ |
+| Chicago core | garage door repair chicago, emergency garage door repair chicago, garage door service chicago | /locations/cincinnati/ |
+| Indianapolis core | garage door repair indianapolis, emergency garage door repair indianapolis, garage door service indianapolis | /locations/ohio/ |
 | Springs | garage door spring repair (chicago / indianapolis), broken garage door spring, torsion spring replacement | /services/broken-spring-repair/ + blog |
 | Openers | garage door opener repair, garage door opener installation, liftmaster / genie opener repair | /services/garage-door-opener-repair-installation/ |
 | Installation | new garage door installation, garage door replacement, insulated / carriage-style garage doors | /services/garage-door-installation/ |

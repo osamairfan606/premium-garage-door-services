@@ -19,7 +19,7 @@ import { blogPosts, postsForService } from '../lib/blog';
 import { breadcrumbSchema, faqSchema, locationSchema } from '../lib/seo';
 import NotFound from './NotFound';
 
-/** One service in one city, e.g. /locations/chicago/broken-spring-repair/. */
+/** One service in one city, e.g. /locations/cincinnati/broken-spring-repair/. */
 export default function CityServicePage({ city, kind }: { city: LocationId; kind: CityServiceKind }) {
   const page = getCityServicePage(city, kind);
   if (!page) return <NotFound />;

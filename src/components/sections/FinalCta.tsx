@@ -26,7 +26,7 @@ export default function FinalCta({ location, title, body }: { location?: Locatio
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
             {body ??
-              `From emergency repairs to routine service, get the help you need for your garage door. We handle broken springs, damaged panels, opener problems and more${location ? ` throughout ${location.label}` : ' in Chicago and Indianapolis'}.`}
+              `From emergency repairs to routine service, get the help you need for your garage door. We handle broken springs, damaged panels, opener problems and more${location ? ` throughout ${location.label}` : ' in Cincinnati and across Ohio'}.`}
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <Button to={contactTo} size="lg">

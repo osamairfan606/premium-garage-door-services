@@ -25,14 +25,14 @@ export default function CommercialPage() {
   return (
     <>
       <Seo
-        title="Commercial Garage Door Repair | Chicago & Indianapolis"
-        description="Commercial garage door repair, opener service, maintenance and door replacement for businesses in Chicago, IL and Indianapolis, IN. Free onsite estimates."
+        title="Commercial Garage Door Repair | Cincinnati & Ohio"
+        description="Commercial garage door repair, opener service, maintenance and door replacement for businesses in Cincinnati and across Ohio. Free onsite estimates."
         path={path}
         jsonLd={[breadcrumbSchema(crumbs), faqSchema(commercialCopy.faqs)]}
       />
       <PageHero
         crumbs={crumbs}
-        eyebrow="Commercial services · Chicago & Indianapolis"
+        eyebrow="Commercial services · Cincinnati & Ohio"
         title="Commercial garage door service"
         accent="that keeps business moving"
         lead="Repairs, opener service, maintenance and door replacement for storefronts, warehouses, workshops and facilities — planned to minimise disruption."
@@ -80,7 +80,7 @@ export default function CommercialPage() {
       {/* One section per city */}
       <section className="section bg-stone-50" id="locations">
         <div className="container">
-          <SectionHeading align="center" eyebrow="Service areas" title={<>Commercial service in <span className="accent-serif text-gold-500">Chicago & Indianapolis</span></>} />
+          <SectionHeading align="center" eyebrow="Service areas" title={<>Commercial service in <span className="accent-serif text-gold-500">Cincinnati & Ohio</span></>} />
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
             {locationList.map(l => {
               const c = commercialCopy.cities[l.id];

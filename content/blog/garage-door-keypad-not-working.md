@@ -44,4 +44,4 @@ Replacement keypads are available for most opener brands, but they need to be co
 
 ## Keypad and opener help
 
-Premium Garage Door Services programs keypads and remotes, and repairs and installs openers, in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services programs keypads and remotes, and repairs and installs openers, in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)

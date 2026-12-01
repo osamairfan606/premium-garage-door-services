@@ -70,7 +70,7 @@ function ReviewCard({ review, index }: { review: Review; index: number }) {
           {review.location && (
             <span className="flex items-center gap-1 text-[13px] text-stone-500">
               <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-              {review.location === 'chicago' ? 'Chicago, IL' : 'Indianapolis, IN'}
+              {review.location === 'cincinnati' ? 'Cincinnati, OH' : 'Ohio'}
             </span>
           )}
           {review.date && <span className="block text-[13px] text-stone-500">{review.date}</span>}

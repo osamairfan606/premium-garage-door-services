@@ -14,7 +14,7 @@ export default function Contact() {
     <>
       <Seo
         title="Contact Us | Free Garage Door Estimate"
-        description="Request a free onsite garage door estimate or call 24/7: Chicago (312) 626-5158, Indianapolis (463) 262-2862."
+        description="Request a free onsite garage door estimate or call 24/7: (283) 210-7627."
         path="/contact"
         jsonLd={[breadcrumbSchema(crumbs)]}
       />

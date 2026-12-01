@@ -1,4 +1,4 @@
-# Premium Garage Door — Chicago & Indianapolis website
+# Premium Garage Door — Cincinnati & Ohio website
 
 A multi-page marketing site for Premium Garage Door, focused on residential garage door service. It is built with React 18, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide icons. Every route is **prerendered to static HTML**, so each page ships with its own title, meta description, canonical URL, Open Graph tags and structured data. The site then hydrates into a single-page app for fast navigation and animation.
 
@@ -32,15 +32,15 @@ Requires Node 18+.
 ### Phone routing (single source of truth)
 
 - `src/config/locations.ts` holds each city's display number and its `tel:` link.
-- On any `/locations/chicago/*` page, every number on the page is Chicago only: header, announcement bar, footer, mobile drawer, floating call bar, CTAs and form. The same rule applies to Indianapolis.
-- On general pages, visitors pick a city through the "Call Now" chooser, the Chicago/Indianapolis tabs, or the two buttons in the mobile call bar.
+- Cincinnati and Ohio share one line, (283) 210-7627. Location pages (`/locations/cincinnati/*`, `/locations/ohio/*`) show it in the header, announcement bar, footer, mobile drawer, floating call bar, CTAs and form.
+- On general pages, visitors pick a city through the "Call Now" chooser, the Cincinnati/Ohio tabs, or the two buttons in the mobile call bar.
 - `npm run qa` checks this automatically on every route.
 
 ## Content that still needs owner input
 
 These items are deliberately left empty or configurable. The original site did not provide them, so none of them have been invented:
 
-- **Service areas, ZIP codes and street addresses** (`locations.ts`). While these are empty, the site says "Chicago and nearby communities — call to confirm".
+- **Service areas, ZIP codes and street addresses** (`locations.ts`). While these are empty, the site says "Cincinnati and nearby communities — call to confirm".
 - **Customer reviews** (`content.ts → reviews`). A reviews section is placed on the Home, About, Services, Residential, Location and Service pages. It stays hidden until genuine reviews are added, and reviews tagged with a `location` only show on that city’s pages.
 - **Social media profiles** (`site.ts → social`). These stay hidden while the list is empty.
 - **Street address in the LocalBusiness schema.** Each city page emits a `HomeAndConstructionBusiness` entity with that city's phone, 24/7 hours and `areaServed`. The `address` is added automatically once `locations.ts → address` holds a verified address (it should match the Google Business Profile).

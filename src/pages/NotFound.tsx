@@ -16,7 +16,7 @@ export default function NotFound() {
         <div className="container">
           <h2 className="text-2xl font-semibold text-ink-900">Popular pages</h2>
           <ul className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-            {[{ label: 'Chicago service area', to: '/locations/chicago' }, { label: 'Indianapolis service area', to: '/locations/indianapolis' }, ...serviceLinks].map(l => (
+            {[{ label: 'Cincinnati service area', to: '/locations/cincinnati' }, { label: 'Ohio service area', to: '/locations/ohio' }, ...serviceLinks].map(l => (
               <li key={l.to}><Link to={l.to} className="block rounded-md border border-stone-200 px-4 py-3 font-medium text-ink-900 transition hover:border-gold-300 hover:bg-stone-50">{l.label}</Link></li>
             ))}
           </ul>

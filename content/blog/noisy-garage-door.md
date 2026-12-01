@@ -56,4 +56,4 @@ Noise often means parts are wearing faster than they should. A yearly [maintenan
 
 ## Want a quieter door?
 
-Premium Garage Door Services repairs rollers, hardware and openers in Chicago and Indianapolis. [Request a free estimate](/contact/) or call [Chicago](/locations/chicago/) or [Indianapolis](/locations/indianapolis/).
+Premium Garage Door Services repairs rollers, hardware and openers in Cincinnati and across Ohio. [Request a free estimate](/contact/) or call [Cincinnati](/locations/cincinnati/) or [Ohio](/locations/ohio/).

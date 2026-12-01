@@ -54,4 +54,4 @@ New doors are heavy, and the springs that balance them hold enormous tension. Re
 
 ## New garage door installation
 
-Premium Garage Door Services installs new garage doors and openers in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/), starting with a free onsite estimate. [Garage door installation](/services/garage-door-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services installs new garage doors and openers in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/), starting with a free onsite estimate. [Garage door installation](/services/garage-door-installation/) · [Request a free estimate](/contact/)

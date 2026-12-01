@@ -15,7 +15,7 @@ import FinalCta from '../components/sections/FinalCta';
 import { getService, services } from '../config/services';
 import { locationList } from '../config/locations';
 import { cityServiceKinds, cityServicePath, kindForService } from '../config/cityServices';
-import { breadcrumbSchema, faqSchema } from '../lib/seo';
+import { breadcrumbSchema, faqSchema, placeOf } from '../lib/seo';
 import { site } from '../config/site';
 import NotFound from './NotFound';
 import { PostCards } from '../components/sections/LatestPosts';
@@ -59,7 +59,7 @@ export default function ServiceDetail({ slug }: { slug: string }) {
             description: s.metaDescription,
             url: `${site.url}${path}`,
             provider: { '@type': 'Organization', '@id': `${site.url}/#organization`, name: site.name },
-            areaServed: locationList.map(l => ({ '@type': 'City', name: `${l.city}, ${l.stateCode}` })),
+            areaServed: locationList.map(placeOf),
           },
         ]}
       />
@@ -105,7 +105,7 @@ export default function ServiceDetail({ slug }: { slug: string }) {
       {/* Available in both locations */}
       <section className="section-tight on-dark bg-ink-900">
         <div className="container">
-          <SectionHeading dark eyebrow="Where we provide it" title={<>{s.name} in <span className="accent-serif text-gold-200">Chicago & Indianapolis</span></>} />
+          <SectionHeading dark eyebrow="Where we provide it" title={<>{s.name} in <span className="accent-serif text-gold-200">Cincinnati & Ohio</span></>} />
           <Stagger className="mt-10 grid gap-5 md:grid-cols-2" stagger={0.12}>
             {locationList.map(l => (
               <StaggerItem key={l.id} className="rounded-lg border border-white/10 bg-ink-800 p-7">

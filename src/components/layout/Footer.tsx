@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <Logo className="h-16" />
             <p className="mt-6 max-w-sm leading-relaxed">
-              Garage door repair, installation and maintenance for homeowners in Chicago and Indianapolis. Free onsite estimates, honest pricing and a 100% satisfaction guarantee.
+              Garage door repair, installation and maintenance for homeowners in Cincinnati and across Ohio. Free onsite estimates, honest pricing and a 100% satisfaction guarantee.
             </p>
             <p className="mt-5 flex items-center gap-2 text-sm text-white/60">
               <Clock3 className="h-4 w-4 text-gold-300" aria-hidden="true" /> {site.hours} · 24/7 emergency service

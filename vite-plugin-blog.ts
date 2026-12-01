@@ -87,7 +87,7 @@ export default function blogPlugin(): Plugin {
       if (data.image && !images.includes(data.image)) {
         throw new Error(`Blog post ${file}: image "${data.image}" not found. Use one of: ${images.filter(n => !n.startsWith('brand') && !n.startsWith('logo')).join(', ')}`);
       }
-      if (data.city && data.city !== 'chicago' && data.city !== 'indianapolis') throw new Error(`Blog post ${file}: city must be chicago or indianapolis`);
+      if (data.city && data.city !== 'cincinnati' && data.city !== 'ohio') throw new Error(`Blog post ${file}: city must be cincinnati or ohio`);
       const words = body.split(/\s+/).filter(Boolean).length;
       posts.push({
         slug,

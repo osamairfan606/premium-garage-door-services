@@ -57,4 +57,4 @@ More ways to protect your home: [garage door security tips](/blog/garage-door-se
 
 ## Smart opener installation
 
-Premium Garage Door Services installs and repairs garage door openers in Chicago and Indianapolis, and can set up remotes, keypads and safety sensors. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services installs and repairs garage door openers in Cincinnati and across Ohio, and can set up remotes, keypads and safety sensors. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)

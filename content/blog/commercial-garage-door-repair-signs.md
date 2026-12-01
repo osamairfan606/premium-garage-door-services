@@ -52,4 +52,4 @@ Regular servicing catches most of these problems early. Use our [commercial over
 
 ## Commercial garage door repair
 
-Premium Garage Door Services repairs commercial overhead doors in Chicago and Indianapolis, with 24/7 emergency service. [Commercial services](/services/commercial/) · [Request a free estimate](/contact/)
+Premium Garage Door Services repairs commercial overhead doors in Cincinnati and across Ohio, with 24/7 emergency service. [Commercial services](/services/commercial/) · [Request a free estimate](/contact/)

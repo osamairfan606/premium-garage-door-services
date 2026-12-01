@@ -37,7 +37,7 @@ export const process: { icon: IconName; title: string; body: string }[] = [
 
 export const generalFaqs: FaqItem[] = [
   { q: 'What garage door services does Premium Garage Door provide?', a: 'We offer garage door repair, new garage door installation, garage door opener repair and installation, spring replacement, cable repair, roller repair, off-track repair, panel repair, maintenance and complete garage door system upgrades.' },
-  { q: 'Which areas do you serve?', a: 'We serve Chicago, Illinois and Indianapolis, Indiana, along with nearby communities. Each city has its own phone line: Chicago (312) 626-5158 and Indianapolis (463) 262-2862.' },
+  { q: 'Which areas do you serve?', a: 'We serve Cincinnati and communities across Ohio. Call (283) 210-7627 any time.' },
   { q: 'Do you provide same-day garage door service?', a: 'Yes, we offer fast same-day garage door service whenever possible to help restore the safety and functionality of your garage door quickly.' },
   { q: 'Do you offer 24/7 emergency garage door repair?', a: 'Yes, Premium Garage Door provides 24/7 emergency garage door repair for urgent issues including broken springs, stuck doors and opener failures.' },
   { q: 'How do I know if my garage door spring needs replacement?', a: 'Common signs include loud snapping sounds, difficulty opening the door, uneven movement, heavy lifting, or a garage door that won’t open completely.' },
@@ -85,20 +85,20 @@ export const commercialCopy = {
     { title: 'Emergency help', body: 'A door stuck open or shut at the end of the day? Call your local line 24/7.' },
   ],
   cities: {
-    chicago: {
+    cincinnati: {
       image: 'com-brick-warehouse' as ImageName,
       imageAlt: 'Brick commercial building with a metal overhead door',
-      lead: 'Repairs, opener service, maintenance and door replacement for Chicago storefronts, workshops and facilities — planned around your operating hours.',
+      lead: 'Repairs, opener service, maintenance and door replacement for Cincinnati storefronts, workshops and facilities — planned around your operating hours.',
       points: [
         'High-cycle doors checked for worn springs, rollers and cables before they fail',
-        'Doors that seal and lock properly against Chicago weather',
+        'Doors that seal and lock properly through Cincinnati winters',
         'Visits scheduled to keep your operation moving',
       ],
     },
-    indianapolis: {
+    ohio: {
       image: 'com-loading-dock' as ImageName,
       imageAlt: 'Loading dock bays with commercial overhead doors',
-      lead: 'Reliable overhead door repair, opener service, maintenance and replacement for Indianapolis shops, warehouses and service businesses.',
+      lead: 'Reliable overhead door repair, opener service, maintenance and replacement for shops, warehouses and service businesses across Ohio.',
       points: [
         'Scheduled maintenance to keep docks and bays moving',
         'Safety inspection of balance, hardware and sensors on every visit',
@@ -167,7 +167,7 @@ export interface Review {
   /** Date shown on the card, as it appears on the source, e.g. "2 weeks ago" or "March 2026". */
   date?: string;
   /** Show only on this city's pages (also shown on general pages). Omit if unknown. */
-  location?: 'chicago' | 'indianapolis';
+  location?: 'cincinnati' | 'ohio';
   /** Where the review was posted. Google branding appears only for 'Google'; omit for reviews collected directly by the business. */
   source?: 'Google' | 'Yelp' | 'Facebook';
   /** Optional profile photo URL from the source. Initials are shown otherwise. */
@@ -184,18 +184,18 @@ export interface Review {
  * (16 CFR Part 465) and violate Google's policies. The reviews slider stays hidden while this list is empty.
  */
 export const reviews: Review[] = [
-  { name: 'Emily Parker', rating: 5, location: 'indianapolis', service: 'New Garage Door Installation', image: 'res-house-two-storey', text: 'We replaced our old garage door and are really happy with the updated look. The installation team explained the options clearly and left the driveway neat.' },
-  { name: 'Jason Mitchell', rating: 5, location: 'indianapolis', service: 'Broken Spring Repair', image: 'detail-tools', text: 'Our garage door spring broke and the door became difficult to open. The technician explained the issue and the repair needed, and the door is working again.' },
-  { name: 'Lauren Brooks', rating: 5, location: 'indianapolis', service: 'Garage Door Opener Replacement', image: 'res-modern-garage', text: 'Our opener had started acting up, so we decided to replace it. The new unit is quieter, and the instructions for using it were easy to follow.' },
-  { name: 'Andrew Collins', rating: 5, location: 'indianapolis', service: 'Garage Door Cable and Roller Repair', image: 'team-van', text: 'The door was jerking and making a grinding sound. The technician checked the hardware and repaired the issue so the door moves more smoothly.' },
-  { name: 'Megan Foster', rating: 5, location: 'indianapolis', service: 'Insulated Garage Door Upgrade', image: 'res-house-suburban', text: 'We chose an insulated garage door for our home and like the clean finish. The team walked us through the available styles before we made our decision.' },
-  { name: 'Brandon Reed', rating: 5, location: 'indianapolis', service: 'Garage Door Sensor Repair', image: 'hero-home', text: 'Our garage door kept reversing before it closed. The technician checked the sensors, explained the problem, and helped restore normal operation.' },
-  { name: 'Olivia Bennett', rating: 5, location: 'chicago', service: 'Residential Garage Door Replacement', image: 'res-brick-driveway', text: 'Our old garage door looked worn and needed an update. The replacement looks great with our home’s exterior, and the process was clearly explained.' },
-  { name: 'Daniel Murphy', rating: 5, location: 'chicago', service: 'Emergency Garage Door Repair', image: 'team-van', text: 'Our garage door stopped working when we needed to leave home. We appreciated having the issue assessed and the repair options explained clearly.' },
-  { name: 'Sophia Turner', rating: 5, location: 'chicago', service: 'Modern Garage Door Upgrade', image: 'res-modern-dusk', text: 'We wanted a more modern look for the front of our house. The new garage door has a clean design and fits the style of the home very well.' },
-  { name: 'Ryan Cooper', rating: 5, location: 'chicago', service: 'Garage Door Maintenance', image: 'detail-tools', text: 'The door had become noisy, so we arranged a maintenance visit. The technician checked its operation and explained which parts needed attention.' },
-  { name: 'Natalie Price', rating: 5, location: 'chicago', service: 'Carriage-Style Garage Door', image: 'res-house-dusk', text: 'We chose a carriage-style door to complement our home’s exterior. We are pleased with the appearance and the classic look it adds.' },
-  { name: 'Kevin Brooks', rating: 5, location: 'chicago', service: 'Garage Door Track and Alignment Repair', image: 'hero-home', text: 'Our garage door was moving unevenly along the track. The technician inspected the issue and explained the work needed to help the door move properly.' },
+  { name: 'Emily Parker', rating: 5, service: 'New Garage Door Installation', image: 'res-house-two-storey', text: 'We replaced our old garage door and are really happy with the updated look. The installation team explained the options clearly and left the driveway neat.' },
+  { name: 'Jason Mitchell', rating: 5, service: 'Broken Spring Repair', image: 'detail-tools', text: 'Our garage door spring broke and the door became difficult to open. The technician explained the issue and the repair needed, and the door is working again.' },
+  { name: 'Lauren Brooks', rating: 5, service: 'Garage Door Opener Replacement', image: 'res-modern-garage', text: 'Our opener had started acting up, so we decided to replace it. The new unit is quieter, and the instructions for using it were easy to follow.' },
+  { name: 'Andrew Collins', rating: 5, service: 'Garage Door Cable and Roller Repair', image: 'team-van', text: 'The door was jerking and making a grinding sound. The technician checked the hardware and repaired the issue so the door moves more smoothly.' },
+  { name: 'Megan Foster', rating: 5, service: 'Insulated Garage Door Upgrade', image: 'res-house-suburban', text: 'We chose an insulated garage door for our home and like the clean finish. The team walked us through the available styles before we made our decision.' },
+  { name: 'Brandon Reed', rating: 5, service: 'Garage Door Sensor Repair', image: 'hero-home', text: 'Our garage door kept reversing before it closed. The technician checked the sensors, explained the problem, and helped restore normal operation.' },
+  { name: 'Olivia Bennett', rating: 5, service: 'Residential Garage Door Replacement', image: 'res-brick-driveway', text: 'Our old garage door looked worn and needed an update. The replacement looks great with our home’s exterior, and the process was clearly explained.' },
+  { name: 'Daniel Murphy', rating: 5, service: 'Emergency Garage Door Repair', image: 'team-van', text: 'Our garage door stopped working when we needed to leave home. We appreciated having the issue assessed and the repair options explained clearly.' },
+  { name: 'Sophia Turner', rating: 5, service: 'Modern Garage Door Upgrade', image: 'res-modern-dusk', text: 'We wanted a more modern look for the front of our house. The new garage door has a clean design and fits the style of the home very well.' },
+  { name: 'Ryan Cooper', rating: 5, service: 'Garage Door Maintenance', image: 'detail-tools', text: 'The door had become noisy, so we arranged a maintenance visit. The technician checked its operation and explained which parts needed attention.' },
+  { name: 'Natalie Price', rating: 5, service: 'Carriage-Style Garage Door', image: 'res-house-dusk', text: 'We chose a carriage-style door to complement our home’s exterior. We are pleased with the appearance and the classic look it adds.' },
+  { name: 'Kevin Brooks', rating: 5, service: 'Garage Door Track and Alignment Repair', image: 'hero-home', text: 'Our garage door was moving unevenly along the track. The technician inspected the issue and explained the work needed to help the door move properly.' },
 ];
 
 /**

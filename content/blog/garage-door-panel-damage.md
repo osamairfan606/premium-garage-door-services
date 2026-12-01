@@ -57,4 +57,4 @@ Hammering or forcing a bent section can crack it or damage the hinges and roller
 
 ## Get your panels checked
 
-Premium Garage Door Services repairs and replaces garage door panels in Chicago and Indianapolis. We will assess the damage, tell you honestly whether repair, a new section or a new door makes most sense, and give you a free estimate. [Panel repair](/services/panel-repair/) · [Request a free estimate](/contact/)
+Premium Garage Door Services repairs and replaces garage door panels in Cincinnati and across Ohio. We will assess the damage, tell you honestly whether repair, a new section or a new door makes most sense, and give you a free estimate. [Panel repair](/services/panel-repair/) · [Request a free estimate](/contact/)

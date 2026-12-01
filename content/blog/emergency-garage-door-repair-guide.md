@@ -56,11 +56,11 @@ Having these details ready saves time:
 - The door's size (single or double) and the opener brand, if you know it
 - Your address or ZIP code and the best phone number to call back
 
-## 24/7 help in Chicago and Indianapolis
+## 24/7 help in Cincinnati and across Ohio
 
 Premium Garage Door Services offers 24/7 emergency garage door repair. Arrival times depend on technician availability and location, and are confirmed when you call.
 
-- [Chicago emergency line](/locations/chicago/)
-- [Indianapolis emergency line](/locations/indianapolis/)
+- [Cincinnati emergency line](/locations/cincinnati/)
+- [Ohio emergency line](/locations/ohio/)
 
 For anything that is not urgent, [request a free estimate](/contact/).

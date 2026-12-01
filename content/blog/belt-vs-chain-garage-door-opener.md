@@ -60,4 +60,4 @@ An opener is designed to guide a balanced door, not to lift its full weight. Bef
 
 ## Need a new opener?
 
-Premium Garage Door Services installs and repairs garage door openers in Chicago and Indianapolis. We will check your door, recommend the right type and set it up safely. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services installs and repairs garage door openers in Cincinnati and across Ohio. We will check your door, recommend the right type and set it up safely. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)

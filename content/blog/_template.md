@@ -5,7 +5,7 @@ date: 2026-10-23
 updated:
 image: res-modern-garage
 imageAlt: Modern home with a dark sectional garage door
-tags: Openers, Garage Door Repair, Chicago
+tags: Openers, Garage Door Repair, Cincinnati
 city:
 services: garage-door-opener-repair-installation
 draft: true
@@ -27,7 +27,7 @@ Short paragraphs. Use the keyword naturally in the first paragraph and in one or
 - **Bold** for key safety warnings
 
 Link to a service page, for example [broken spring repair](/services/broken-spring-repair/),
-or a city page: [garage door repair in Chicago](/locations/chicago/).
+or a city page: [garage door repair in Cincinnati](/locations/cincinnati/).
 
 ## When to call a professional
 

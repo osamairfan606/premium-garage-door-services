@@ -24,7 +24,7 @@ export default function LocationPage({ locationId }: { locationId: LocationId })
   const other = otherLocation(loc.id);
   const path = `/locations/${loc.id}`;
   const crumbs = [{ label: 'Home', to: '/' }, { label: 'Locations', to: '/#locations' }, { label: loc.label, to: path }];
-  // Brand + city in the title for searches such as "premium garage door services chicago"; keep it within 60 characters.
+  // Brand + city in the title for searches such as "premium garage door services cincinnati"; keep it within 60 characters.
   const brandTitle = `Garage Door Repair ${loc.city} | ${site.brandName}`;
   const title = brandTitle.length <= 60 ? brandTitle : `${site.brandName} ${loc.city} | 24/7 Repair`;
 
@@ -79,7 +79,7 @@ export default function LocationPage({ locationId }: { locationId: LocationId })
                 </ul>
               ) : (
                 <p className="mt-3 leading-relaxed text-stone-600">
-                  {loc.city}, {loc.state} and nearby communities. Call or send a request with your ZIP code and we’ll confirm availability at your address.
+                  {loc.scope === 'state' ? `Communities across ${loc.state}.` : `${loc.city}, ${loc.state} and nearby communities.`} Call or send a request with your ZIP code and we’ll confirm availability at your address.
                 </p>
               )}
               {loc.zipCodes.length > 0 && <p className="mt-3 text-sm text-stone-500">ZIP codes: {loc.zipCodes.join(', ')}</p>}

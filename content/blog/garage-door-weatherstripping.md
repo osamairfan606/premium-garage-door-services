@@ -8,7 +8,7 @@ tags: Maintenance, Winter, Weatherstripping
 services: maintenance-tune-up, garage-door-installation
 ---
 
-Weatherstripping is the rubber and vinyl sealing around your garage door. When it wears out, cold air, rain, snow, leaves and pests get in, and the door can freeze to the ground in winter. Replacing worn seals is one of the simplest ways to make a garage more comfortable in Chicago and Indianapolis.
+Weatherstripping is the rubber and vinyl sealing around your garage door. When it wears out, cold air, rain, snow, leaves and pests get in, and the door can freeze to the ground in winter. Replacing worn seals is one of the simplest ways to make a garage more comfortable in Cincinnati and across Ohio.
 
 ## Types of garage door seals
 
@@ -45,4 +45,4 @@ If the door panels themselves are thin, dented or uninsulated, sealing the edges
 
 ## Get your seals checked
 
-Seal checks and replacement are part of our [garage door maintenance and tune-up](/services/maintenance-tune-up/), along with lubrication, hardware tightening, balance testing and a full safety inspection. Premium Garage Door Services serves [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Request a free estimate](/contact/).
+Seal checks and replacement are part of our [garage door maintenance and tune-up](/services/maintenance-tune-up/), along with lubrication, hardware tightening, balance testing and a full safety inspection. Premium Garage Door Services serves [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Request a free estimate](/contact/).

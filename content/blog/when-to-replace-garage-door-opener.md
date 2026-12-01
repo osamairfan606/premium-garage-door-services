@@ -48,4 +48,4 @@ If the opener has simply stopped, try the checks in [garage door opener not work
 
 ## Opener repair and replacement
 
-Premium Garage Door Services repairs and installs garage door openers in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). We will tell you honestly whether a repair or a new opener makes more sense. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services repairs and installs garage door openers in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). We will tell you honestly whether a repair or a new opener makes more sense. [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)

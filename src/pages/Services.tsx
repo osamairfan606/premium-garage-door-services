@@ -16,7 +16,7 @@ export default function ServicesPage() {
     <>
       <Seo
         title="Garage Door Services | Repair, Springs & Openers"
-        description="Garage door repair, spring replacement, opener installation, off-track, cable, roller and panel repair, maintenance and new doors in Chicago and Indianapolis."
+        description="Garage door repair, spring replacement, opener installation, off-track, cable, roller and panel repair, maintenance and new doors in Cincinnati and across Ohio."
         path="/services"
         jsonLd={[breadcrumbSchema(crumbs)]}
       />
@@ -25,7 +25,7 @@ export default function ServicesPage() {
         eyebrow="All services"
         title="Garage door services,"
         accent="handled end to end."
-        lead="Repair, installation, opener setup, spring replacement, cable repair, maintenance and full garage door system upgrades — for homeowners in Chicago and Indianapolis."
+        lead="Repair, installation, opener setup, spring replacement, cable repair, maintenance and full garage door system upgrades — for homeowners in Cincinnati and across Ohio."
         image="res-modern-dusk"
         imageAlt="Contemporary home at dusk with a modern garage"
       >

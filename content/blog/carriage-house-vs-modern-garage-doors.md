@@ -8,7 +8,7 @@ tags: New Garage Doors, Installation, Design
 services: garage-door-installation
 ---
 
-A new garage door can change how your whole home looks from the street. Two of the most popular styles are carriage-style doors and modern doors. Both are available in insulated versions for Chicago and Indianapolis winters, so the choice is mostly about the look of your home and how you want the door to feel.
+A new garage door can change how your whole home looks from the street. Two of the most popular styles are carriage-style doors and modern doors. Both are available in insulated versions for Cincinnati and Ohio winters, so the choice is mostly about the look of your home and how you want the door to feel.
 
 ## Carriage-style garage doors
 
@@ -61,4 +61,4 @@ Darker colours can show dust and may fade faster in strong sun. Wood needs refin
 
 ## Free onsite estimate for a new door
 
-Premium Garage Door Services installs new garage doors in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). We will measure your opening, show you style and insulation options and give you a free written estimate. [Garage door installation](/services/garage-door-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services installs new garage doors in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). We will measure your opening, show you style and insulation options and give you a free written estimate. [Garage door installation](/services/garage-door-installation/) · [Request a free estimate](/contact/)

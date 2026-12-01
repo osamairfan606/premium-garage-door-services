@@ -6,7 +6,7 @@ import { Stagger, StaggerItem } from '../ui/Reveal';
 import { cityServiceKinds, cityServicePath, cityServicesFor, type CityServiceKind } from '../../config/cityServices';
 import type { Location } from '../../config/locations';
 
-/** Links to a city's own service pages (e.g. /locations/chicago/broken-spring-repair/). */
+/** Links to a city's own service pages (e.g. /locations/cincinnati/broken-spring-repair/). */
 export default function CityServiceLinks({ loc, exclude, title }: { loc: Location; exclude?: CityServiceKind; title?: React.ReactNode }) {
   const pages = cityServicesFor(loc.id).filter(p => p.kind !== exclude);
   return (

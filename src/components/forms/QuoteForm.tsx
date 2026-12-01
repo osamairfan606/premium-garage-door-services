@@ -38,7 +38,7 @@ export function formatPhone(raw: string) {
 function validate(s: FormState): Errors {
   const e: Errors = {};
   // Order matches the visual field order so focus moves to the first invalid field.
-  if (!s.location) e.location = 'Please choose Chicago or Indianapolis.';
+  if (!s.location) e.location = 'Please choose Cincinnati or Ohio.';
   if (s.fullName.trim().length < 2) e.fullName = 'Please enter your full name.';
   const digits = s.phone.replace(/\D/g, '');
   if (!digits) e.phone = 'Please enter a phone number so we can reach you.';
@@ -102,7 +102,7 @@ export default function QuoteForm({ defaultLocation, defaultService, lockLocatio
     address: '', preferredDate: '', timeSlot: '', description: '', consent: false,
   });
 
-  // Query-string preselection (?location=chicago&service=Broken%20Spring), applied after hydration.
+  // Query-string preselection (?location=cincinnati&service=Broken%20Spring), applied after hydration.
   useEffect(() => {
     const q = getLocation(params.get('location') ?? undefined);
     const svc = params.get('service');

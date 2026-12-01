@@ -21,7 +21,7 @@ export default function PrivacyPolicy() {
               <p>When you request an estimate or contact us, we may collect:</p>
               <ul>
                 <li>Your name, phone number and email address</li>
-                <li>Your service address or ZIP code and preferred service location (Chicago or Indianapolis)</li>
+                <li>Your service address or ZIP code and preferred service location (Cincinnati or Ohio)</li>
                 <li>Details about your garage door, the service you need and your preferred appointment date and time</li>
                 <li>Any other information you choose to include in your message</li>
               </ul>

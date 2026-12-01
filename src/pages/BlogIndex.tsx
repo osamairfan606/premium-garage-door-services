@@ -17,7 +17,7 @@ export default function BlogIndex() {
     <>
       <Seo
         title="Garage Door Tips & Guides | Blog"
-        description="Garage door repair tips, maintenance checklists and buying guides for homeowners and businesses in Chicago and Indianapolis from Premium Garage Door Services."
+        description="Garage door repair tips, maintenance checklists and buying guides for homeowners and businesses in Cincinnati and across Ohio from Premium Garage Door Services."
         path={path}
         jsonLd={[
           breadcrumbSchema(crumbs),
@@ -31,7 +31,7 @@ export default function BlogIndex() {
           },
         ]}
       />
-      <PageHero size="sm" crumbs={crumbs} eyebrow="Blog" title="Garage door tips" accent="& guides." lead="Practical advice on repairs, maintenance, openers and new doors from our Chicago and Indianapolis technicians." />
+      <PageHero size="sm" crumbs={crumbs} eyebrow="Blog" title="Garage door tips" accent="& guides." lead="Practical advice on repairs, maintenance, openers and new doors from our Cincinnati and Ohio technicians." />
 
       <section className="section bg-stone-50">
         <div className="container">

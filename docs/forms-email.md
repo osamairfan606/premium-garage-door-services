@@ -20,8 +20,8 @@ The endpoint only works on GoDaddy, because it needs PHP and WordPress. On Verce
    ```bash
    wp option update premium_quote_to "info@premiumdoorservices.com"
    # optional, to send each city's requests to a different inbox:
-   wp option update premium_quote_to_chicago "chicago@premiumdoorservices.com"
-   wp option update premium_quote_to_indianapolis "indy@premiumdoorservices.com"
+   wp option update premium_quote_to_cincinnati "cincinnati@premiumdoorservices.com"
+   wp option update premium_quote_to_ohio "ohio@premiumdoorservices.com"
    ```
    If this is not set, emails go to the WordPress admin email.
 3. **Make delivery reliable.** Sending through the mailbox itself keeps emails out of spam:

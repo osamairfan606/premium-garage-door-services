@@ -8,7 +8,7 @@ tags: Spring Repair, Springs
 services: broken-spring-repair
 ---
 
-Every garage door relies on springs to lift its weight. Most homes in Chicago and Indianapolis use one of two systems: **torsion springs** or **extension springs**. Knowing which one you have helps you describe a problem when you call for help, and helps you understand the options a technician gives you.
+Every garage door relies on springs to lift its weight. Most homes in Cincinnati and across Ohio use one of two systems: **torsion springs** or **extension springs**. Knowing which one you have helps you describe a problem when you call for help, and helps you understand the options a technician gives you.
 
 ## How to tell which springs you have
 
@@ -62,4 +62,4 @@ Some doors can be converted from extension to torsion springs. Ask about it duri
 
 ## Need spring repair?
 
-Our technicians repair and replace both spring types in Chicago and Indianapolis. [Request a free estimate](/contact/) or call your local line for 24/7 help.
+Our technicians repair and replace both spring types in Cincinnati and across Ohio. [Request a free estimate](/contact/) or call your local line for 24/7 help.

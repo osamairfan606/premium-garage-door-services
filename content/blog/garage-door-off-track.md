@@ -73,4 +73,4 @@ During an [off-track repair](/services/off-track-repair/), a technician will usu
 
 ## Get your door back on track safely
 
-Premium Garage Door Services handles off-track repairs in Chicago and Indianapolis, with 24/7 emergency service. Call [Chicago](/locations/chicago/) or [Indianapolis](/locations/indianapolis/), or [request a free estimate](/contact/).
+Premium Garage Door Services handles off-track repairs in Cincinnati and across Ohio, with 24/7 emergency service. Call [Cincinnati](/locations/cincinnati/) or [Ohio](/locations/ohio/), or [request a free estimate](/contact/).

@@ -60,4 +60,4 @@ If you need your car urgently and the door will not open, do not force it. Forci
 
 Call for help if you see a broken spring or cable, the door is crooked, the motor runs but the door does not move, or the checks above do not solve the problem.
 
-Premium Garage Door Services repairs garage doors that will not open in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/), with 24/7 emergency service and same-day appointments whenever possible. [Garage door repair](/services/garage-door-repair/) · [Request a free estimate](/contact/)
+Premium Garage Door Services repairs garage doors that will not open in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/), with 24/7 emergency service and same-day appointments whenever possible. [Garage door repair](/services/garage-door-repair/) · [Request a free estimate](/contact/)

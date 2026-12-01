@@ -9,8 +9,8 @@
  *
  * Recipients (set once with WP-CLI, see docs/forms-email.md):
  *   premium_quote_to               e.g. "info@premiumdoorservices.com" (comma-separated for several)
- *   premium_quote_to_chicago       optional, overrides for Chicago requests
- *   premium_quote_to_indianapolis  optional, overrides for Indianapolis requests
+ *   premium_quote_to_cincinnati    optional, overrides for Cincinnati requests
+ *   premium_quote_to_ohio          optional, overrides for Ohio requests
  * Falls back to the WordPress admin email.
  */
 
@@ -55,7 +55,7 @@ if ($str('website', 200) !== '' || (isset($data['elapsedMs']) && (int) $data['el
     respond(200, ['ok' => true]); // look successful to bots
 }
 
-$locations = ['chicago' => 'Chicago, IL', 'indianapolis' => 'Indianapolis, IN'];
+$locations = ['cincinnati' => 'Cincinnati, OH', 'ohio' => 'Ohio'];
 $locationId = is_string($data['location'] ?? null) && isset($locations[$data['location']]) ? $data['location'] : '';
 $lead = [
     'Name'           => $str('fullName', 100),

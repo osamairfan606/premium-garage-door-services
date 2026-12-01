@@ -26,7 +26,7 @@ export default function About() {
     <>
       <Seo
         title="About Premium Garage Door Services"
-        description="Premium Garage Door Services: dependable garage door repair, installation and maintenance in Chicago and Indianapolis, with honest, upfront pricing."
+        description="Premium Garage Door Services: dependable garage door repair, installation and maintenance in Cincinnati and across Ohio, with honest, upfront pricing."
         path="/about"
         jsonLd={[breadcrumbSchema(crumbs)]}
       />
@@ -46,7 +46,7 @@ export default function About() {
               <p>
                 From broken springs and damaged panels to garage door openers and new installations, we provide practical solutions for a wide range of garage door needs. Garage door problems can’t wait, so we offer same-day service whenever possible and a 24/7 line for emergencies.
               </p>
-              <p>Today we serve homeowners in Chicago, Illinois and Indianapolis, Indiana — each with its own local phone line.</p>
+              <p>Today we serve homeowners in Cincinnati and communities across Ohio, all on one 24/7 line.</p>
             </Reveal>
           </div>
           <Reveal variants={slideIn('right')} className="relative">

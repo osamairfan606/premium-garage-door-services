@@ -29,10 +29,10 @@ git add content/blog && git commit -m "Blog: my new post" && git push
 | `description` | yes | 120–160 characters. Shown under the title in Google. |
 | `date` | yes | `YYYY-MM-DD`. Newest posts are listed first. |
 | `updated` | no | Set when you revise an old post. |
-| `image` | no | Name of a site image: `hero-home`, `team-van`, `detail-tools`, `res-house-dusk`, `res-house-suburban`, `res-house-two-storey`, `res-brick-driveway`, `res-modern-dusk`, `res-modern-garage`, `com-numbered-doors`, `com-brick-warehouse`, `com-loading-dock`, `chicago-dusk`, `chicago-night`, `chicago-river`, `indy-dusk`, `indy-skyline`, `indy-sunset`. To add your own photos, see "Adding new images". |
+| `image` | no | Name of a site image: `hero-home`, `team-van`, `detail-tools`, `res-house-dusk`, `res-house-suburban`, `res-house-two-storey`, `res-brick-driveway`, `res-modern-dusk`, `res-modern-garage`, `com-numbered-doors`, `com-brick-warehouse`, `com-loading-dock`. To add your own photos, see "Adding new images". |
 | `imageAlt` | no | Describe the photo. |
-| `tags` | no | Comma separated, for example `Openers, Chicago`. The first tag is shown above the title. |
-| `city` | no | `chicago` or `indianapolis`. The post's call buttons then show only that city's number. |
+| `tags` | no | Comma separated, for example `Openers, Cincinnati`. The first tag is shown above the title. |
+| `city` | no | `cincinnati` or `ohio`. The post's call buttons then show only that city's number. |
 | `draft` | no | `true` keeps the post unpublished. |
 
 ## Writing rules that help ranking
@@ -41,12 +41,12 @@ git add content/blog && git commit -m "Blog: my new post" && git push
 - **Use the keyword naturally** in the title, the first paragraph and one heading. Do not repeat it unnaturally.
 - **Headings:** `##` for sections and `###` for sub-points. Never use `#`, because the title is already the page's H1.
 - **Aim for 700–1,500 words** of useful, original content. Never copy text from other sites.
-- **Link to two or three pages on the site**, such as a service page (`/services/broken-spring-repair/`), a city page (`/locations/chicago/`) or `/contact/`. Always include the trailing slash.
+- **Link to two or three pages on the site**, such as a service page (`/services/broken-spring-repair/`), a city page (`/locations/cincinnati/`) or `/contact/`. Always include the trailing slash.
 - **Write only what is true.** Do not invent prices, years in business, awards, reviews or guarantees the company does not offer.
 - **Safety first.** Spring and cable work is dangerous, so advise readers to call a professional.
 
 ## Adding new images
 
-1. Put a JPG or PNG in `assets-src/company/`, using a lowercase file name like `job-spring-chicago.jpg`.
+1. Put a JPG or PNG in `assets-src/company/`, using a lowercase file name like `job-spring-cincinnati.jpg`.
 2. Run `npm run images`. This creates optimised WebP files and registers the name.
 3. Use that name (without the extension) in `image:`.

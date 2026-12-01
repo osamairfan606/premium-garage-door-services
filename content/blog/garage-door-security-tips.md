@@ -62,4 +62,4 @@ Reset the opener's memory, reprogram all remotes and keypads, and change the key
 
 ## Opener upgrades and security checks
 
-Premium Garage Door Services installs openers, programs remotes and keypads, and checks doors for safe, secure operation in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)
+Premium Garage Door Services installs openers, programs remotes and keypads, and checks doors for safe, secure operation in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Opener repair and installation](/services/garage-door-opener-repair-installation/) · [Request a free estimate](/contact/)

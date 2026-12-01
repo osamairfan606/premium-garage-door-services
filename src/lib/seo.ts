@@ -9,6 +9,10 @@ export const canonicalPath = (path: string) => (path === '/' || path.endsWith('/
 
 export const absoluteUrl = (path: string) => `${site.url}${canonicalPath(path)}`;
 
+/** A city page is a City in its State; the statewide page is the State itself. */
+export const placeOf = (l: Location) =>
+  l.scope === 'state' ? { '@type': 'State', name: l.state } : { '@type': 'City', name: l.city, containedInPlace: { '@type': 'State', name: l.state } };
+
 export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
@@ -20,10 +24,9 @@ export function organizationSchema() {
     url: site.url + '/',
     logo: `${site.url}/images/logo-480.png`,
     contactPoint: [
-      { '@type': 'ContactPoint', telephone: '+1-312-626-5158', contactType: 'customer service', areaServed: 'Chicago, IL', availableLanguage: 'English' },
-      { '@type': 'ContactPoint', telephone: '+1-463-262-2862', contactType: 'customer service', areaServed: 'Indianapolis, IN', availableLanguage: 'English' },
+      { '@type': 'ContactPoint', telephone: locationList[0].phoneE164, contactType: 'customer service', areaServed: locationList.map(l => l.label), availableLanguage: 'English' },
     ],
-    areaServed: locationList.map(l => ({ '@type': 'City', name: l.city, containedInPlace: { '@type': 'State', name: l.state } })),
+    areaServed: locationList.map(placeOf),
     knowsAbout: [...services.map(s => s.name), 'Commercial garage door repair', 'Emergency garage door repair'],
     ...(site.social.length ? { sameAs: site.social.map(s => s.href) } : {}),
   };
@@ -45,7 +48,7 @@ export function websiteSchema() {
 const allWeek = { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' };
 
 const cityAreaServed = (loc: Location) => [
-  { '@type': 'City', name: loc.city, containedInPlace: { '@type': 'State', name: loc.state } },
+  placeOf(loc),
   ...loc.serviceAreas.map(name => ({ '@type': 'Place', name: `${name}, ${loc.stateCode}` })),
 ];
 
@@ -89,7 +92,7 @@ export function locationSchema(loc: Location, serviceType = 'Garage door repair 
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: `${serviceType} in ${loc.city}, ${loc.stateCode}`,
+    name: `${serviceType} in ${loc.label}`,
     serviceType,
     url: absoluteUrl(path),
     areaServed: cityAreaServed(loc),

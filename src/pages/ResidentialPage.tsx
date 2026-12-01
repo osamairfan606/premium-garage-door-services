@@ -37,7 +37,7 @@ export default function ResidentialPage({ locationId }: { locationId?: LocationI
     ? [{ label: 'Home', to: '/' }, { label: loc.label, to: `/locations/${loc.id}` }, { label: 'Residential', to: path }]
     : [{ label: 'Home', to: '/' }, { label: 'Services', to: '/services' }, { label: 'Residential', to: path }];
   const faqs = [...(copy?.faqs ?? []), ...residentialCopy.faqs];
-  const heroImage = loc ? (loc.id === 'chicago' ? 'res-house-two-storey' : 'res-house-suburban') : 'res-house-dusk';
+  const heroImage = loc ? (loc.id === 'cincinnati' ? 'res-house-two-storey' : 'res-house-suburban') : 'res-house-dusk';
 
   return (
     <>
@@ -46,7 +46,7 @@ export default function ResidentialPage({ locationId }: { locationId?: LocationI
         description={
           loc
             ? `Residential garage door repair, spring replacement, opener service and installation in ${loc.label}. Free onsite estimates. Call ${loc.phoneDisplay}.`
-            : 'Residential garage door repair, spring replacement, opener installation, off-track repair and new doors in Chicago and Indianapolis. Free onsite estimates.'
+            : 'Residential garage door repair, spring replacement, opener installation, off-track repair and new doors in Cincinnati and across Ohio. Free onsite estimates.'
         }
         path={path}
         jsonLd={[breadcrumbSchema(crumbs), faqSchema(faqs), ...(loc ? [locationSchema(loc, 'Residential garage door repair and installation', path)] : [])]}

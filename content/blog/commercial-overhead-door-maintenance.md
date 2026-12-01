@@ -48,6 +48,6 @@ The right interval depends on how often each door is used. Busy dock and service
 
 Tell us which doors are critical and when they can be taken out of service. Visits can be scheduled to keep your operation moving where possible.
 
-## Commercial door service in Chicago and Indianapolis
+## Commercial door service in Cincinnati and across Ohio
 
-Premium Garage Door Services provides commercial garage door repair, opener service, maintenance and door replacement in both cities. Commercial door types vary, so call with the door type, size and opener model and we will confirm we can help. [Commercial garage door services](/services/commercial/) · [Request a free estimate](/contact/)
+Premium Garage Door Services provides commercial garage door repair, opener service, maintenance and door replacement in Cincinnati and across Ohio. Commercial door types vary, so call with the door type, size and opener model and we will confirm we can help. [Commercial garage door services](/services/commercial/) · [Request a free estimate](/contact/)

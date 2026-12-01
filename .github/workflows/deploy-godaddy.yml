@@ -167,7 +167,7 @@ jobs:
         run: |
           code() { curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$1"; }
           fail=0
-          for p in /about/ /services/ /services/commercial/ /blog/ /contact/ /locations/chicago/ /locations/indianapolis/ /sitemap.xml; do
+          for p in /about/ /services/ /services/commercial/ /blog/ /contact/ /locations/cincinnati/ /locations/ohio/ /sitemap.xml; do
             c=$(code "$SITE_URL$p"); echo "$c $p"; [ "$c" = "200" ] || fail=1
           done
           c=$(code "$SITE_URL/api/quote.php"); echo "$c /api/quote.php (expect 405 = PHP runs)"; [ "$c" = "405" ] || fail=1
@@ -182,7 +182,7 @@ jobs:
               || { echo "::error::Home page is not the new site (check the cache)"; fail=1; }
             # URLs without a trailing slash: GoDaddy answers 200 directly or 301s to the slash version.
             # Accept only that canonical redirect, and require the final page to return 200.
-            for p in /about /services/commercial /locations/chicago; do
+            for p in /about /services/commercial /locations/cincinnati; do
               first=$(code "$SITE_URL$p")
               read -r final url < <(curl -s -o /dev/null -L --max-redirs 3 -w '%{http_code} %{url_effective}' --max-time 30 "$SITE_URL$p")
               echo "$first $p -> $final $url"

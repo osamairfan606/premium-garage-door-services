@@ -46,6 +46,28 @@ for (const { path: route } of allRoutePaths) {
 }
 fs.writeFileSync(path.join(DIST, '404.html'), page('/__not-found__'));
 
+// Moved pages (Chicago -> Cincinnati, Indianapolis -> Ohio, December 2026). The deploy never deletes files, so the
+// old folders stay on the server and are served as-is; overwrite them with a noindex page that forwards at once
+// (Google treats an instant meta refresh like a permanent redirect). Kept out of the sitemap.
+const cityMoves = { chicago: 'cincinnati', indianapolis: 'ohio' };
+const redirects = {
+  '/blog/how-to-choose-a-garage-door-company-chicago': '/blog/how-to-choose-a-garage-door-company-cincinnati',
+  '/blog/how-to-choose-a-garage-door-company-indianapolis': '/blog/how-to-choose-a-garage-door-company-ohio',
+};
+for (const [from, to] of Object.entries(cityMoves)) {
+  for (const { path: route } of allRoutePaths.filter(r => r.path.startsWith(`/locations/${to}`))) {
+    redirects[route.replace(`/locations/${to}`, `/locations/${from}`)] = route;
+  }
+}
+for (const [from, to] of Object.entries(redirects)) {
+  const url = `${site.url}${to}/`;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="${url}"><meta http-equiv="refresh" content="0; url=${to}/"><script>location.replace(${JSON.stringify(`${to}/`)} + location.search + location.hash)</script></head><body><p>This page has moved to <a href="${to}/">${url}</a>.</p></body></html>\n`;
+  fs.mkdirSync(path.join(DIST, from.slice(1)), { recursive: true });
+  fs.writeFileSync(path.join(DIST, from.slice(1), 'index.html'), html);
+  fs.writeFileSync(path.join(DIST, `${from.slice(1)}.html`), html);
+}
+console.log(`redirects: ${Object.keys(redirects).length}`);
+
 const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -90,7 +112,7 @@ ${cityServicePages.map(p => `- [${cityServiceKinds[p.kind].name} in ${locationLi
 ## Services
 ${services.map(s => `- [${s.name}](${u(`/services/${s.slug}`)}): ${s.summary}`).join('\n')}
 - [Residential garage door services](${u('/services/residential')})
-- [Commercial garage door services](${u('/services/commercial')}): repairs, openers, maintenance and door replacement for businesses in both cities.
+- [Commercial garage door services](${u('/services/commercial')}): repairs, openers, maintenance and door replacement for businesses in Cincinnati and across Ohio.
 
 ## Guides
 ${blogPosts.map(p => `- [${p.title}](${u(`/blog/${p.slug}`)}): ${p.description}`).join('\n')}

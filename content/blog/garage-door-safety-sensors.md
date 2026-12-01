@@ -58,4 +58,4 @@ Our technicians handle sensor alignment and wiring as part of [garage door repai
 
 ## Need sensor repair?
 
-Premium Garage Door Services repairs garage door sensors and openers in Chicago and Indianapolis. [Request a free estimate](/contact/) or call your local line for 24/7 help.
+Premium Garage Door Services repairs garage door sensors and openers in Cincinnati and across Ohio. [Request a free estimate](/contact/) or call your local line for 24/7 help.

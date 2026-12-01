@@ -53,4 +53,4 @@ Booking with Premium Garage Door Services for the first time? Mention it when yo
 
 ## Request your free estimate
 
-We provide free onsite estimates in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/). [Request a free estimate](/contact/) · [Our services](/services/)
+We provide free onsite estimates in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/). [Request a free estimate](/contact/) · [Our services](/services/)

@@ -46,6 +46,6 @@ Torsion springs sit on a bar above the door. Extension springs run along the hor
 
 Springs store enormous tension. Adjusting or replacing them without the right tools and training can cause serious injury. If you think a spring is worn or broken, stop using the door and call a professional.
 
-## Spring replacement in Chicago and Indianapolis
+## Spring replacement in Cincinnati and across Ohio
 
-Premium Garage Door Services replaces garage door springs in [Chicago](/locations/chicago/) and [Indianapolis](/locations/indianapolis/), with 24/7 emergency service and same-day appointments whenever possible. [Broken spring repair](/services/broken-spring-repair/) · [Request a free estimate](/contact/)
+Premium Garage Door Services replaces garage door springs in [Cincinnati](/locations/cincinnati/) and [Ohio](/locations/ohio/), with 24/7 emergency service and same-day appointments whenever possible. [Broken spring repair](/services/broken-spring-repair/) · [Request a free estimate](/contact/)
