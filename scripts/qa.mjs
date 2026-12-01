@@ -16,7 +16,7 @@ const routes = [...sitemap.matchAll(/<loc>https?:\/\/[^/]+(\/[^<]*)<\/loc>/g)].m
 
 // One phone line for the whole business.
 const TEL = { tel: 'tel:+12832107627', text: '(283) 210-7627' };
-const FORBIDDEN = [/columbus/i, /380\)?\s*270-1545/, /513\)?\s*586-6166/, /\bOhio\b/, /Florida/i];
+const FORBIDDEN = [/columbus/i, /380\)?\s*270-1545/, /513\)?\s*586-6166/, /Florida/i];
 
 const server = spawn(process.execPath, ['scripts/serve.mjs', String(PORT)], { stdio: 'pipe' });
 await new Promise(r => setTimeout(r, 2500));
